@@ -8,7 +8,7 @@
   <a href="mailto:idea.work@proton.com">
     <img src="https://img.shields.io/badge/Contact-Email-DDA0DD?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email">
   </a>
-  <img src="https://img.shields.io/badge/Made_with-Passion-87CEEB?style=for-the-badge&logo=heart&logoColor=white" alt="Made with Passion">
+  <img src="https://img.shields.io/badge/Made_with_Passion-87CEEB?style=for-the-badge&logo=heart&logoColor=white" alt="Made with Passion">
   <br><br>
   
   <img src="https://img.shields.io/badge/Status-Active-B2FBA5?style=flat-square" alt="Status" />
@@ -33,57 +33,66 @@
 ## 🛠️ ภาษาที่เราใช้ (Our Tech Stack)
 *เราหลงใหลในการเขียนโค้ดและเทคโนโลยีต่างๆ เหล่านี้* 💻✨
 
-<div align="center">
-  <h4>🔹 Languages & Core</h4>
-  <img src="https://img.shields.io/badge/C-A9C4EB?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-DDA0DD?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-FFB6C1?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Rust-FFDAB9?style=for-the-badge&logo=rust&logoColor=black" alt="Rust" />
-  <img src="https://img.shields.io/badge/Pawn-8A2BE2?style=for-the-badge&logo=code&logoColor=white" alt="Pawn" />
-  <img src="https://img.shields.io/badge/Go-B2FBA5?style=for-the-badge&logo=go&logoColor=black" alt="Go" />
-  <br><br>
+<!-- กล่องที่ 1: Core Languages -->
+<div style="background-color: #FFF0F5; border: 1px solid #FFD1DC; border-radius: 12px; padding: 15px; margin-bottom: 15px;">
+  <h4 align="center">🔹 Languages & Core</h4>
+  <div align="center">
+    <img src="https://img.shields.io/badge/C-A9C4EB?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+    <img src="https://img.shields.io/badge/C%2B%2B-DDA0DD?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+    <img src="https://img.shields.io/badge/C%23-FFB6C1?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+    <img src="https://img.shields.io/badge/Rust-FFDAB9?style=for-the-badge&logo=rust&logoColor=black" alt="Rust" />
+    <img src="https://img.shields.io/badge/Pawn-8A2BE2?style=for-the-badge&logo=code&logoColor=white" alt="Pawn" />
+    <img src="https://img.shields.io/badge/Go-B2FBA5?style=for-the-badge&logo=go&logoColor=black" alt="Go" />
+  </div>
+</div>
 
-  <h4>🔹 Web, Mobile & App</h4>
-  <img src="https://img.shields.io/badge/Python-B0E0E6?style=for-the-badge&logo=python&logoColor=black" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-FFFACD?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-AEC6CF?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PHP-E6E6FA?style=for-the-badge&logo=php&logoColor=black" alt="PHP" />
-  <img src="https://img.shields.io/badge/Java-FFD1DC?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
-  <img src="https://img.shields.io/badge/Kotlin-E0B0FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Swift-FFB6C1?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Ruby-FFC0CB?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
-  <img src="https://img.shields.io/badge/Lua-E0B0FF?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
-  <br><br>
+<!-- กล่องที่ 2: Web, Mobile & Frameworks -->
+<div style="background-color: #F3E5F5; border: 1px solid #E1BEE7; border-radius: 12px; padding: 15px; margin-bottom: 15px;">
+  <h4 align="center">🔹 Web, Mobile & Frameworks</h4>
+  <div align="center">
+    <img src="https://img.shields.io/badge/Python-B0E0E6?style=for-the-badge&logo=python&logoColor=black" alt="Python" />
+    <img src="https://img.shields.io/badge/JavaScript-FFFACD?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/TypeScript-AEC6CF?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/PHP-E6E6FA?style=for-the-badge&logo=php&logoColor=black" alt="PHP" />
+    <img src="https://img.shields.io/badge/Java-FFD1DC?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
+    <img src="https://img.shields.io/badge/Kotlin-E0B0FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+    <img src="https://img.shields.io/badge/Swift-FFB6C1?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+    <img src="https://img.shields.io/badge/Ruby-FFC0CB?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
+    <img src="https://img.shields.io/badge/Lua-E0B0FF?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+    <br><br>
+    <img src="https://img.shields.io/badge/React-87CEEB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+    <img src="https://img.shields.io/badge/Vue.js-B2FBA5?style=for-the-badge&logo=vuedotjs&logoColor=black" alt="Vue" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/Node.js-C1E1C1?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
+    <img src="https://img.shields.io/badge/Express-FFDAB9?style=for-the-badge&logo=express&logoColor=black" alt="Express" />
+    <img src="https://img.shields.io/badge/Flutter-B0E0E6?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+    <img src="https://img.shields.io/badge/Laravel-FFB6C1?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+    <img src="https://img.shields.io/badge/HTML5-FFE4E1?style=for-the-badge&logo=html5&logoColor=black" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-E6E6FA?style=for-the-badge&logo=css3&logoColor=black" alt="CSS3" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-AEC6CF?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/SASS-FFC0CB?style=for-the-badge&logo=sass&logoColor=white" alt="SASS" />
+  </div>
+</div>
 
-  <h4>🔹 Frameworks & Libraries</h4>
-  <img src="https://img.shields.io/badge/React-87CEEB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Vue.js-B2FBA5?style=for-the-badge&logo=vuedotjs&logoColor=black" alt="Vue" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-C1E1C1?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-FFDAB9?style=for-the-badge&logo=express&logoColor=black" alt="Express" />
-  <img src="https://img.shields.io/badge/Flutter-B0E0E6?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Laravel-FFB6C1?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/HTML5-FFE4E1?style=for-the-badge&logo=html5&logoColor=black" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-E6E6FA?style=for-the-badge&logo=css3&logoColor=black" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-AEC6CF?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/SASS-FFC0CB?style=for-the-badge&logo=sass&logoColor=white" alt="SASS" />
-  <br><br>
-
-  <h4>🔹 Databases, Cloud & Tools</h4>
-  <img src="https://img.shields.io/badge/MySQL-B0C4DE?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-A9C4EB?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-C1E1C1?style=for-the-badge&logo=mongodb&logoColor=black" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-FFD1DC?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Firebase-FFFACD?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Docker-B0E0E6?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-FFDAB9?style=for-the-badge&logo=amazon-aws&logoColor=black" alt="AWS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-E6E6FA?style=for-the-badge&logo=github-actions&logoColor=black" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-FFDAB9?style=for-the-badge&logo=git&logoColor=black" alt="Git" />
-  <img src="https://img.shields.io/badge/Figma-FFC0CB?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/VS_Code-87CEEB?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FFB6C1?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+<!-- กล่องที่ 3: Databases, Cloud & Tools -->
+<div style="background-color: #E0F7FA; border: 1px solid #B2EBF2; border-radius: 12px; padding: 15px; margin-bottom: 15px;">
+  <h4 align="center">🔹 Databases, Cloud & Tools</h4>
+  <div align="center">
+    <img src="https://img.shields.io/badge/MySQL-B0C4DE?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/PostgreSQL-A9C4EB?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/MongoDB-C1E1C1?style=for-the-badge&logo=mongodb&logoColor=black" alt="MongoDB" />
+    <img src="https://img.shields.io/badge/Redis-FFD1DC?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+    <img src="https://img.shields.io/badge/Firebase-FFFACD?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+    <br><br>
+    <img src="https://img.shields.io/badge/Docker-B0E0E6?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/AWS-FFDAB9?style=for-the-badge&logo=amazon-aws&logoColor=black" alt="AWS" />
+    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+    <img src="https://img.shields.io/badge/GitHub_Actions-E6E6FA?style=for-the-badge&logo=github-actions&logoColor=black" alt="GitHub Actions" />
+    <img src="https://img.shields.io/badge/Git-FFDAB9?style=for-the-badge&logo=git&logoColor=black" alt="Git" />
+    <img src="https://img.shields.io/badge/Figma-FFC0CB?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+    <img src="https://img.shields.io/badge/VS_Code-87CEEB?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+    <img src="https://img.shields.io/badge/Postman-FFB6C1?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  </div>
 </div>
 
 <br>
@@ -91,11 +100,19 @@
 ---
 
 ## 🌟 สมาชิกของเรา (Our Members)
-*ทีมงานผู้อยู่เบื้องหลังความสำเร็จของเรา*
+*ทีมงานผู้อยู่เบื้องหลังความสำเร็จของเรา* 🎀
 
 <div align="center">
-  <a href="https://github.com/idea-production/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=idea-production/.github" alt="Contributors" />
+  <a href="https://github.com/lukmayxenx" target="_blank" title="lukmayxenx">
+    <img src="https://github.com/lukmayxenx.png" width="120" height="120" style="border-radius: 50%; object-fit: cover; border: 4px solid #FFB6C1; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="lukmayxenx" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/bxnzx" target="_blank" title="bxnzx">
+    <img src="https://github.com/bxnzx.png" width="120" height="120" style="border-radius: 50%; object-fit: cover; border: 4px solid #DDA0DD; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="bxnzx" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/simso-x" target="_blank" title="simso-x">
+    <img src="https://github.com/simso-x.png" width="120" height="120" style="border-radius: 50%; object-fit: cover; border: 4px solid #87CEEB; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="simso-x" />
   </a>
 </div>
 
